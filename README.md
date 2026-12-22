@@ -73,7 +73,21 @@ AI açıklama katmanı (sağlayıcıdan bağımsız, onaylı aksiyonlar)
 
 ## 🖼️ Ekran Görüntüleri
 
-*Yakında eklenecek.*
+*Kurgusal bir demo hesapla alınmıştır.*
+
+<p align="center">
+  <img src="docs/ana-sayfa.png" width="200" alt="Ana sayfa">
+  <img src="docs/antrenman-oncesi.png" width="200" alt="Antrenman öncesi önerilen yükler">
+  <img src="docs/antrenman.png" width="200" alt="Antrenman ekranı">
+  <img src="docs/anatomi-3d.png" width="200" alt="3D anatomi animasyonu">
+</p>
+<p align="center">
+  <img src="docs/beslenme.png" width="200" alt="Beslenme">
+  <img src="docs/ilerleme.png" width="200" alt="Kilo trendi">
+  <img src="docs/basarilar.png" width="200" alt="Seviye ve rozetler">
+</p>
+
+<p align="center"><sub>Ana sayfa · Kişisel yük önerileri · Antrenman · 3D anatomi · Beslenme · Kilo trendi · Seviye ve rozetler</sub></p>
 
 ## 📫 İletişim
 
