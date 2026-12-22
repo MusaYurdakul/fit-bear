@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" width="180" alt="Fit Bear logosu"></p>
+
 # 🐻 Fit Bear — Kişisel Veriye Dayalı Fitness Uygulaması
 
 > 🔒 **Bu proje ticari olarak geliştirilmektedir — kaynak kodu kapalıdır.** Bu depo yalnızca tanıtım amaçlıdır. Demo veya detaylı bilgi için [iletişime geçebilirsiniz](#-i̇letişim).
