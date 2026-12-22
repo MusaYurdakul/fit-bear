@@ -1,16 +1,23 @@
-# 🏋️ Fit Yurdakul — Kişisel Veriye Dayalı Fitness Uygulaması
+# 🐻 Fit Bear — Kişisel Veriye Dayalı Fitness Uygulaması
 
 > 🔒 **Bu proje ticari olarak geliştirilmektedir — kaynak kodu kapalıdır.** Bu depo yalnızca tanıtım amaçlıdır. Demo veya detaylı bilgi için [iletişime geçebilirsiniz](#-i̇letişim).
 
-Antrenman, toparlanma ve beslenmeyi tek yerde takip eden; önerilerini genel kalıplardan değil **kullanıcının kendi verisinden** üreten mobil öncelikli fitness uygulaması. Yakında mobil uygulama olarak yayında.
+Antrenman, kardiyo, toparlanma ve beslenmeyi tek yerde takip eden; önerilerini genel kalıplardan değil **kullanıcının kendi verisinden** üreten mobil öncelikli fitness uygulaması. Yakında mobil uygulama olarak yayında.
 
 ## ✨ Özellikler
 
 **🏋️ Antrenman**
-- Hedefe göre (kas, güç, performans) ve kilo fazına göre (bulk / cut) otomatik plan oluşturucu
-- Set, tekrar ve ağırlık takibi; dinlenme sayacı, tahmini 1RM ve kişisel rekor (PR) tespiti
+- Hedefe ve kilo fazına (bulk / cut) göre otomatik plan oluşturucu + **hazır antrenman programları kütüphanesi**
+- Set, tekrar ve ağırlık takibi; süpersetler, dinlenme sayacı, tahmini 1RM ve kişisel rekor (PR) tespiti
+- **Sesli koç:** dinlenme süresi, son 10 saniye ve sıradaki set sesli okunur
+- **3D anatomi animasyonları:** hareketlerin hangi kasları çalıştırdığı animasyonlu vücut modelinde gösterilir
+- **Kas ısı haritası:** son 7 gün / 4 haftanın set dağılımı vücut haritası üzerinde
 - **İnternet olmadan antrenman:** setler cihazda kaydedilir, bağlantı gelince senkronize edilir
-- Takvim: antrenmanı atla, başka güne taşı; taşıma için akıllı gün önerisi
+- Hevy ve Strong uygulamalarından antrenman geçmişi aktarımı
+
+**🏃 Kardiyo ve Esneme**
+- Kronometreli veya elle kardiyo kaydı, tahmini kalori ve tempo (çevrimdışı da çalışır)
+- Rehberli esneme rutinleri: ısınma, soğuma, sabah ve masa başı
 
 **📈 Kişisel öneri motoru**
 - Kademeli yüklenme (progressive overload) önerileri: her öneri kanıtıyla birlikte gösterilir
@@ -19,15 +26,21 @@ Antrenman, toparlanma ve beslenmeyi tek yerde takip eden; önerilerini genel kal
 
 **🥗 Beslenme**
 - Kalori ve makro hedefleri, kilo trendine göre kalibrasyon
-- Besin arama ve **barkod okuma**, öğün kaydı (çevrimdışı da çalışır)
+- **Barkod okuma**, Türk yemekleri kataloğu ve **fotoğraftan kalori tahmini**
+- *"Ne yesem?"*: günün kalan kalori ve proteinine göre öğün önerisi
+- **Ramazan modu:** sahur/iftar saatleri, hafifletilmiş antrenmanlar, iftar sonrası hatırlatmalar
 
 **❤️ Toparlanma**
-- Uyku, dinlenik nabız ve günlük check-in'den **hazırlık skoru**
-- Deload ve hafifletme önerileri
+- Uyku, dinlenik nabız ve günlük check-in'den **hazırlık skoru**; deload önerileri
 - Bluetooth nabız kemeriyle canlı nabız takibi
-- Apple Sağlık dışa aktarımı ve CSV'den veri aktarımı (dosya cihazda işlenir, sunucuya yüklenmez)
+- Apple Sağlık ve CSV'den veri aktarımı (dosya cihazda işlenir, sunucuya yüklenmez)
 
-**🤖 Yapay zekâ açıklamaları**
+**🏆 Motivasyon ve Sosyal**
+- Seviye/XP sistemi, rozet aileleri ve hikâye tarzı **yılın özeti** (paylaşılabilir kart)
+- Davet linki / QR kod ile arkadaş ekleme, akış, tepki ve yorumlar, kardiyo meydan okumaları
+- Web push bildirimleri: antrenman günü, su hatırlatması, haftalık özet
+
+**🤖 Yapay zekâ**
 - AI yalnızca motorun ürettiği sonuçları **açıklar**, kendisi hesap yapmaz
 - Uydurma sayı koruması: yanıttaki her sayı gerçek veriyle doğrulanır
 - AI yalnızca kullanıcının açık izniyle çalışır; ad, e-posta gibi kimlik bilgileri gönderilmez
@@ -50,11 +63,11 @@ AI açıklama katmanı (sağlayıcıdan bağımsız, onaylı aksiyonlar)
 - **Monorepo:** web istemcisi, API, fitness motoru ve ortak şemalar ayrı paketler
 - **Çevrimdışı öncelikli:** IndexedDB kuyruğu, idempotent senkronizasyon, çoklu cihaz desteği
 - **Gizlilik:** sağlık verisi loglanmaz, hesap silme tek işlemde gerçek silmedir, verini dışa aktarabilirsin
-- **Kalite:** 60+ test dosyası (birim + veritabanı entegrasyonu) ve uçtan uca (Playwright) testler
+- **Kalite:** 85+ test dosyası, 500+ test (birim + veritabanı entegrasyonu) ve uçtan uca (Playwright) testler
 
 ## 🛠️ Teknolojiler
 
-`TypeScript` · `React` · `Vite (PWA)` · `TanStack Query` · `Node.js` · `Fastify` · `Prisma` · `PostgreSQL` · `Zod` · `Vitest` · `Playwright`
+`TypeScript` · `React` · `Vite (PWA)` · `TanStack Query` · `Three.js` · `Node.js` · `Fastify` · `Prisma` · `PostgreSQL` · `Zod` · `Web Push` · `Vitest` · `Playwright`
 
 ## 🖼️ Ekran Görüntüleri
 
